@@ -26,3 +26,16 @@ uploads/
 src/main/webapp/final_model/
 # Prevent large native installers from being committed
 *.exe
+
+# Temporary development files
+2.ipynb
+fr.html
+new.html
+
+# Database
+*.db
+
+# Eclipse
+.settings/
+.classpath
+.project
